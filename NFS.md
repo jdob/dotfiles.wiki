@@ -28,6 +28,8 @@ Open up port 2049 over UDP and TCP
     sudo iptables -I INPUT -p udp -m udp --dport 2049 -j ACCEPT
     sudo /sbin/service iptables save
 
+---
+
 ### Client
 
 Example <code>/etc/fstab</code> entry:
