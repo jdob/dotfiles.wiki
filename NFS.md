@@ -30,6 +30,6 @@ Open up port 2049 over UDP and TCP
 
 # NFS Client
 
-* Example <code>/etc/fstab</code> entry:
+Example <code>/etc/fstab</code> entry:
 
     <host>:<dir>       <local_dir>       nfs  user,noauto  0  0
