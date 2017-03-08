@@ -1,4 +1,4 @@
-# NFS Server
+## Server
 
 Add entries to <code>/etc/exports</code> (the * can be replaced with an IP or hostname):
 
@@ -28,7 +28,7 @@ Open up port 2049 over UDP and TCP
     sudo iptables -I INPUT -p udp -m udp --dport 2049 -j ACCEPT
     sudo /sbin/service iptables save
 
-# NFS Client
+## Client
 
 Example <code>/etc/fstab</code> entry:
 
