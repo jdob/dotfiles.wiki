@@ -15,3 +15,9 @@ Display detailed information about a container or image:
 Push an image to Docker Hub:
 
     docker push <username>/<image>
+
+### Configuration
+
+On Fedora, add insecure registries (technically, command line args) to:
+
+    /etc/sysconfig/docker
