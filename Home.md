@@ -1,5 +1,6 @@
 * [[DNS]]
 * [[Docker]]
+* [[Fish Shell]]
 * [[NetworkManager]]
 * [[NFS]]
 * [[SSH]]
