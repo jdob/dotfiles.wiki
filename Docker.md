@@ -12,6 +12,14 @@ Display detailed information about a container or image:
 
     docker inspect <id>
 
+Build an image with a specific tag (assuming the Dockerfile is in the current directory):
+
+    docker build -t <username>/<image_name>:<tag> .
+
+Tag an image:
+
+    docker tag <source>:<tag> <new>:<tag>
+
 Push an image to Docker Hub:
 
     docker push <username>/<image>
